@@ -11,6 +11,10 @@
   "99571885f4a35732.bin",
   "005aa89f687d3c07.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18120454403170682",
+ "baglanti": "https://www.instagram.com/reel/DhQloO2zA-X/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-22T17:28:41Z"
 }

@@ -11,6 +11,10 @@
   "f8143f18bf9c4d4f.bin",
   "68e9839b8c532d3c.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18129877432899889",
+ "baglanti": "https://www.instagram.com/reel/DhSlv-Pygw4/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-23T12:07:53Z"
 }

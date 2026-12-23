@@ -11,6 +11,10 @@
   "ce30cc640f2e33c0.bin",
   "d2d4af94fcf9038f.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18014202009008486",
+ "baglanti": "https://www.instagram.com/reel/DhSUqAyhtY9/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-23T09:38:33Z"
 }

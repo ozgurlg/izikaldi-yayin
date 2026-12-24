@@ -11,6 +11,10 @@
   "c6955b227e61fbd5.bin",
   "f1378571a7768d4b.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18015193358791127",
+ "baglanti": "https://www.instagram.com/reel/DhV3Mpoxldo/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-24T18:37:58Z"
 }

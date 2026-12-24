@@ -11,6 +11,10 @@
   "b87a51fbd12e7e46.bin",
   "384d42b98b083ce3.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "17964538356294476",
+ "baglanti": "https://www.instagram.com/reel/DhV_zfko9CS/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-24T19:53:24Z"
 }

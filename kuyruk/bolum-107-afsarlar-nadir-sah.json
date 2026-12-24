@@ -11,6 +11,10 @@
   "6326a1010ca10c22.bin",
   "9bd6aac51f02400a.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18139048669749923",
+ "baglanti": "https://www.instagram.com/reel/DhVs48YssjL/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-24T17:07:57Z"
 }

@@ -11,6 +11,10 @@
   "06901c4b9965fa5b.bin",
   "abcdb4803627055e.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18023573747952493",
+ "baglanti": "https://www.instagram.com/reel/DhYRsFcSRKh/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-25T17:07:56Z"
 }

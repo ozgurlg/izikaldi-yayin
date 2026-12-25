@@ -1,0 +1,16 @@
+{
+ "bolum": "bolum-119-gokturkce-saymak",
+ "video_sha256": "d245a36c1ead285231fc272c2e9f7a1baa2a43b937cf08dd540ed2003c7d6025",
+ "sifreli": true,
+ "zaman": "2026-12-25T12:00:00Z",
+ "aciklama": "Göktürkçede kaç yaşındasın? 31'e \"bir kırk\" diyorlardı.\n\nKül Tigin yazıtında \"bir kırk yaşayur erti\" yazıyor. Kırk bir değil, otuz bir: varacakları onluğu söylüyorlardı, kırka giderken bir. Yazıyı çözen Thomsen bile kırk bir diye çevirmişti.\n\nSenin yaşın: önce son rakam, sonra bir sonraki onluk. 35 isen beş kırk. Yaşın tam onluksa olduğu gibi kalır.\n\nGöktürkçede kaç yaşındasın? Yoruma yaz 👇\n\nKaynak: Chen 2021; Radloff; Erdal 2004; Clauson 1959; Thomsen 1896; Karadavut 2020; Tokyürek 2014. Çizimler temsilîdir.\n\n#tarih #göktürkçe #kültigin #türkçe #izikaldı",
+ "video": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/39590d603a383b3c.bin",
+ "kapak": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/fab501c7be8ef5c5.bin",
+ "kapak_ani": 0.0,
+ "varliklar": [
+  "39590d603a383b3c.bin",
+  "fab501c7be8ef5c5.bin"
+ ],
+ "durum": "bekliyor",
+ "deneme": 0
+}

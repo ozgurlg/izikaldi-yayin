@@ -1,0 +1,16 @@
+{
+ "bolum": "bolum-123-gokturkce-sesli",
+ "video_sha256": "5c9129b18b0d06b0c1b5a7f6cf96b05d6244affdc54d339087221d1f163c7d52",
+ "sifreli": true,
+ "zaman": "2026-12-27T09:30:00Z",
+ "aciklama": "Göktürk taşında t ile g yazıyor. Bir yerde dağ demek, başka bir yerde gibi.\n\nSesli harf yazılmamış. Okuyan, harfin kalın mı ince mi olduğuna bakıp anlıyordu: kalınsa tag, yani dağ; inceyse teg, yani gibi.\n\nAynı satırda bir söz daha var: böri teg, kurt gibi. Bilge Kağan, babasının askerini böyle anlatıyor.\n\n\"Böri teg\"i videodan önce okuyabilir miydin? Yoruma yaz 👇\n\nKaynak: Chen 2021; Erdal 2004; Radloff; Meyer; Clauson 1972. Kuralın istisnaları var, çizimler temsilîdir.\n\n#tarih #göktürkçe #göktürk #türkçe #izikaldı",
+ "video": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/1431783c1451cde3.bin",
+ "kapak": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/76eb4fc80bc5fb97.bin",
+ "kapak_ani": 0.0,
+ "varliklar": [
+  "1431783c1451cde3.bin",
+  "76eb4fc80bc5fb97.bin"
+ ],
+ "durum": "bekliyor",
+ "deneme": 0
+}

@@ -11,6 +11,10 @@
   "5dbc59305bfd10ce.bin",
   "a3ab3fce553a6b77.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "17899589127435038",
+ "baglanti": "https://www.instagram.com/reel/Dhcnv0YtFZj/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-27T09:37:38Z"
 }

@@ -11,6 +11,10 @@
   "c5ede75a68f8048b.bin",
   "61290b79f2279e0c.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18113813459321859",
+ "baglanti": "https://www.instagram.com/reel/DhdbSJmCMue/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-27T17:08:08Z"
 }

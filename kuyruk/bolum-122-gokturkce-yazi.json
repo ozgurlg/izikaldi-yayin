@@ -1,0 +1,16 @@
+{
+ "bolum": "bolum-122-gokturkce-yazi",
+ "video_sha256": "35d14f685f6f1cd8cafd4203360dd832942f246bd36954fd6f17b1dea6e28596",
+ "sifreli": true,
+ "zaman": "2026-12-27T14:30:00Z",
+ "aciklama": "Göktürk yazısına ne oldu? Aynı kelime, üç ayrı yazı: tengri.\n\nGöktürkler taşa dört harfle kazıdı. Fatih'in 1473 tarihli mektubunda aynı kelime Uygur ve Arap harfleriyle yazıyor.\n\nKaşgarlı Mahmud'un \"Türk yazısı\" dediği de Göktürk yazısı değil, Uygur yazısı.\n\nÜç yazıdan hangisi sana daha güzel geldi? Yoruma yaz 👇\n\nKaynak: Arat 1939; Chen 2021; Erdal 2004; Sertkaya 1990; Battulga 2015; Dankoff–Kelly. Bırakılma nedeni araştırmacıların yorumudur, çizimler temsilîdir.\n\n#tarih #göktürkçe #uygur #türkçe #izikaldı",
+ "video": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/111bb2bd9094c363.bin",
+ "kapak": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/8f8d455bf55be514.bin",
+ "kapak_ani": 0.0,
+ "varliklar": [
+  "111bb2bd9094c363.bin",
+  "8f8d455bf55be514.bin"
+ ],
+ "durum": "bekliyor",
+ "deneme": 0
+}

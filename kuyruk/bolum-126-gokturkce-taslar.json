@@ -11,6 +11,10 @@
   "2876106dd1b1318a.bin",
   "b4be4fd781105bc4.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18066267917549079",
+ "baglanti": "https://www.instagram.com/reel/DhgAFRkNvUZ/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-28T17:08:06Z"
 }

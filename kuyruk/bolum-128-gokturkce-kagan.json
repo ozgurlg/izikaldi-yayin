@@ -11,6 +11,10 @@
   "fe86f2c6b11bf63a.bin",
   "e6931c379fdfbd49.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "17922893115554825",
+ "baglanti": "https://www.instagram.com/reel/DhhxbW4P_Sz/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-29T09:38:29Z"
 }

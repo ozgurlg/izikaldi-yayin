@@ -1,0 +1,16 @@
+{
+ "bolum": "bolum-130-gokturkce-anlam",
+ "video_sha256": "915a473b2d898c425857208effc59102869118a5763ab2e1d45b75798aa949d5",
+ "sifreli": true,
+ "zaman": "2026-12-29T17:00:00Z",
+ "aciklama": "Yavuz, Göktürkçede kötü demekti.\n\nBilge Kağan taşında zor bir gün bu kelimeyle anlatılıyor: Biz az ertimiz, yabız ertimiz. Sayımız azdı, hâlimiz kötüydü. İzi bugün \"yavuz hırsız\" sözünde duruyor.\n\nSizin orada yavuz ne demek? 👇\n\nKaynak: Chen 2021; Radloff; Thomsen 1896; Mert 2015; Clauson; TDK; Nişanyan; Kubbealtı; Kasımoğlu Dönmez 2025; Maden ve Demir 2017. Çizimler temsilîdir.\n\n#tarih #göktürkçe #türkçe #orhunyazıtları #izikaldı",
+ "video": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/d528c8e24b969618.bin",
+ "kapak": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/988d6ddcc53ceb5f.bin",
+ "kapak_ani": 0.0,
+ "varliklar": [
+  "d528c8e24b969618.bin",
+  "988d6ddcc53ceb5f.bin"
+ ],
+ "durum": "bekliyor",
+ "deneme": 0
+}

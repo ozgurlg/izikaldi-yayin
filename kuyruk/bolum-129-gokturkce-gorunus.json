@@ -11,6 +11,10 @@
   "8db2f8a668cd0241.bin",
   "b1e393665542820c.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "17922980184509786",
+ "baglanti": "https://www.instagram.com/reel/DhiYQtJhCqt/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-29T15:18:03Z"
 }

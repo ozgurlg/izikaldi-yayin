@@ -11,6 +11,10 @@
   "cd2b99b95959f827.bin",
   "199702a2ff94ed86.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18025546739979162",
+ "baglanti": "https://www.instagram.com/reel/DhkWKC-BFpD/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-30T09:38:14Z"
 }

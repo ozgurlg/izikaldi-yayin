@@ -1,0 +1,16 @@
+{
+ "bolum": "bolum-132-gokturkce-adini-yaz",
+ "video_sha256": "5514ab49b61453e25b6307246903c4cdc27145b89fc82246dd8e0b8fe6334e63",
+ "sifreli": true,
+ "zaman": "2026-12-30T14:30:00Z",
+ "aciklama": "Göktürk taşını yazan adamın adı, aynı taşta iki türlü yazılmış.\n\nAdı Yollug. Bir yerde tek l ile, bir yerde iki l ile; ikisi de doğru.\n\nBir adı Göktürk harfleriyle yazarken önce seslisine bakıyorsun: kalınsa kalın harfler, inceyse ince harfler. Bu yüzden Murat ile Mert'te r ile t değişiyor. M aynı kalıyor, çünkü onun tek harfi var.\n\nSenin adında kalın sesli mi var, ince sesli mi? Yoruma yaz 👇\n\nKaynak: Chen 2021; Radloff 1892; Yıldırım 2024; Erdal 2004; Meyer 1965. Bugünkü adların yazılışı bizim uyarlamamızdır, çizimler temsilîdir.\n\n#tarih #göktürkçe #göktürk #türkçe #izikaldı",
+ "video": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/aab642fe6a832716.bin",
+ "kapak": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/46db030b24a8167e.bin",
+ "kapak_ani": 0.0,
+ "varliklar": [
+  "aab642fe6a832716.bin",
+  "46db030b24a8167e.bin"
+ ],
+ "durum": "bekliyor",
+ "deneme": 0
+}

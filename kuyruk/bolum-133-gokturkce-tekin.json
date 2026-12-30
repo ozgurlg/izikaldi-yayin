@@ -11,6 +11,10 @@
   "68032d88fb5c7b6a.bin",
   "1b603926d1e6dd97.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18113517454953869",
+ "baglanti": "https://www.instagram.com/reel/DhlJpv0C6Oo/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-30T17:08:04Z"
 }

@@ -11,6 +11,10 @@
   "182794fd5368c974.bin",
   "c5e6c10c6bddc467.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18132155873304623",
+ "baglanti": "https://www.instagram.com/reel/DhndQKwtKLI/",
+ "not": "paylaşıldı",
+ "paylasim": "2026-12-31T14:38:17Z"
 }

@@ -1,0 +1,16 @@
+{
+ "bolum": "bolum-137-gokturkce-bayrak",
+ "video_sha256": "eca46b846bdd63532632ed714618e812cbd4ad915d6c58eceac91cd697289fcb",
+ "sifreli": true,
+ "zaman": "2027-01-01T09:30:00Z",
+ "aciklama": "Göktürk bayrağı gerçekten mavi miydi?\n\nEski kayıtlarda bayrak direğinin tepesinde altın bir kurt başı var. Renk ise yazmıyor. Göktürkler kurda böri diyordu.\n\nSizce kurt başının altında kumaş mı vardı, at kılı mı? 👇\n\nKaynak: Zhou shu 50; Sui shu 51, 84; Kül Tigin D12; Erkoç 2008, 2018; Chen Han 2018; Öztürk 2015; Atsız 1969. Çizimler temsilîdir.\n\n#tarih #göktürkçe #göktürk #orhunyazıtları #izikaldı",
+ "video": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/d19b489f4f086dff.bin",
+ "kapak": "https://github.com/ozgurlg/izikaldi-yayin/releases/download/gecici/30580062cb6f5e2c.bin",
+ "kapak_ani": 0.0,
+ "varliklar": [
+  "d19b489f4f086dff.bin",
+  "30580062cb6f5e2c.bin"
+ ],
+ "durum": "bekliyor",
+ "deneme": 0
+}

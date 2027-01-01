@@ -11,6 +11,10 @@
   "1c5ce3a3f431dfb5.bin",
   "e2a03764f8d00bc6.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "17973856359248534",
+ "baglanti": "https://www.instagram.com/reel/DhqCFFOhJZi/",
+ "not": "paylaşıldı",
+ "paylasim": "2027-01-01T14:37:52Z"
 }

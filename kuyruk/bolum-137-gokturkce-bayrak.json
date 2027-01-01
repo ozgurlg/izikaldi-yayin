@@ -11,6 +11,10 @@
   "d19b489f4f086dff.bin",
   "30580062cb6f5e2c.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18138417052684986",
+ "baglanti": "https://www.instagram.com/reel/DhpfuFiTKce/",
+ "not": "paylaşıldı",
+ "paylasim": "2027-01-01T09:37:47Z"
 }

@@ -11,6 +11,10 @@
   "427f8199d9edf1fa.bin",
   "d512b0dde87ca111.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18113528924369123",
+ "baglanti": "https://www.instagram.com/reel/Dhsm35GBcxp/",
+ "not": "paylaşıldı",
+ "paylasim": "2027-01-02T14:37:59Z"
 }

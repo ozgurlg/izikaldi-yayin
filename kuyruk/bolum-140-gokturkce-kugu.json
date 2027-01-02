@@ -11,6 +11,10 @@
   "7b74be297bbb9685.bin",
   "3651e616044c20be.bin"
  ],
- "durum": "bekliyor",
- "deneme": 0
+ "durum": "paylasildi",
+ "deneme": 1,
+ "kimlik": "18120863972164873",
+ "baglanti": "https://www.instagram.com/reel/DhsEhSOxpaK/",
+ "not": "paylaşıldı",
+ "paylasim": "2027-01-02T09:37:43Z"
 }
